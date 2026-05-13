@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Cadastre Inspector</string>
+    <string name="login_logo_desc">Логотип системы</string>
+    <string name="login_title">Cadastre Invent</string>
+    <string name="login_subtitle">Рабочий терминал инспектора</string>
+    <string name="login_email_hint">Корпоративный Email</string>
+    <string name="login_password_hint">Пароль доступа</string>
+    <string name="login_button_text">Авторизация</string>
+    <string name="login_success">Авторизация успешна</string>
+</resources>

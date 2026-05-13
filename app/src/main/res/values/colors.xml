@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#2563EB</color>
+    <color name="brand_primary_dark">#1D4ED8</color>
+    <color name="brand_dark_slate">#0F172A</color>
+
+    <color name="bg_form">#FFFFFF</color>
+    <color name="bg_screen">#F8FAFC</color>
+
+    <color name="border_light">#E2E8F0</color>
+
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_white_alpha">#BBDDF8</color>
+</resources>
